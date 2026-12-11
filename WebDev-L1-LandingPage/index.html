@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeCars - T1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">
+            <a href="#"><img class="logo_icon" src="image/marque.png" alt="" aria-hidden="true">Luxe<span>Cars</span></a>
+        </div>
+        <button class="menu_toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="menu">
+            <ul id="main-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#cars">Vehicules</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <button class="btn">LOGIN</button>
+    </div>
+
+    <!-- Accueil -->
+     <section id="home">
+        <div class="left">
+            <h2>Choisissez <span>Votre Voiture</span> En Toute Confiance</h2>
+            <p>Des modèles d'exception inspectés par nos experts, avec un accompagnement sur mesure de l'achat jusqu'à la livraison.</p>
+            <a href="#cars" class="btn">ACHETER MAINTENANT</a>
+        </div>
+        <div class="right">
+            <img src="image/log.png">
+        </div>
+     </section>
+
+     <!-- Vehicule -->
+      <section id="cars">
+        <h1 class="section_title">NOS VEHICULES</h1>
+        <div class="images">
+            <ul>
+                <li class="car">
+                    <div>
+                        <img src="image/bmw.jpg">
+                    </div>
+                    <span>BMW i8</span>
+                    <span class="prix">90 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+
+                 <li class="car">
+                    <div>
+                        <img src="image/ferrari.jpg">
+                    </div>
+                    <span>FERRARI SPIDER</span>
+                    <span class="prix">300 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+
+                 <li class="car">
+                    <div>
+                        <img src="image/img3.jpg">
+                    </div>
+                    <span>FORD MUSTANG GT</span>
+                    <span class="prix">55 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+
+                 <li class="car">
+                    <div>
+                        <img src="image/bugatti.jpg">
+                    </div>
+                    <span>BUGATTI CHIRON</span>
+                    <span class="prix">3 000 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+
+                 <li class="car">
+                    <div>
+                        <img src="image/audi.jpg">
+                    </div>
+                    <span>AUDI R8 V10</span>
+                    <span class="prix">160 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+
+                 <li class="car">
+                    <div>
+                        <img src="image/lambo.jpg">
+                    </div>
+                    <span>LAMBORGHINI HURACÁN</span>
+                    <span class="prix">250 000 $</span>
+                    <a href="#" class="btn_buy">ACHETER MAINTENANT</a>
+                </li>
+            </ul>
+        </div>
+      </section>
+
+      <!-- Service -->
+       <section id="services">
+            <h1 class="section_title">NOS SERVICES</h1>
+            <div class="list_service">
+                <div class="service">
+                    <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+                    <h3>Dépannage</h3>
+                    <p>Assistance rapide et remorquage sécurisé à tout moment.</p>
+                    <a href="#" class="read_more">Lire Plus</a>
+                </div>
+
+                 <div class="service">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <h3>Entretien & Révision</h3>
+                    <p>Révisions complètes et suivi régulier de votre véhicule.</p>
+                    <a href="#" class="read_more">Lire Plus</a>
+                </div>
+
+                 <div class="service">
+                    <i class="fa-solid fa-car-side" aria-hidden="true"></i>
+                    <h3>Achat & Livraison</h3>
+                    <p>Achat simplifié et livraison soignée jusqu'à vous.</p>
+                    <a href="#" class="read_more">Lire Plus</a>
+                </div>
+            </div>
+       </section>
+
+       <!-- contact -->
+        <section id="contact">
+            <h1 class="section_title">NOS CONTACTS</h1>
+            <div class="localisation_contact_div">
+                <div class="localisation">
+                    <h4>Notre Adresse</h4>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3767.2934306018406!2d2.612885074778452!3d9.382968283348003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zOcKwMjInNTguNyJOIDLCsDM2JzU1LjciRQ!5e1!3m2!1sen!2sbj!4v1795537031596!5m2!1sen!2sbj" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+
+                <div class="form_contact">
+                    <h4>Envoyer un message </h4>
+                    <form action="#">
+                        <input type="text" placeholder="Nom Complet">
+                        <input type="email" placeholder="Email">
+                        <input type="text" placeholder="Objet">
+                        <textarea cols="30" rows="10" placeholder="Votre Message"></textarea>
+                        <input type="submit" value="Envoyer">
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer_content">
+                <a class="footer_logo" href="#home">Luxe<span>Cars</span></a>
+                <nav class="footer_navigation" aria-label="Navigation de pied de page">
+                    <a href="#home">Accueil</a>
+                    <a href="#cars">Vehicules</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="social_links" aria-label="Réseaux sociaux">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.5 9h3.4v11.5H3.5V9Zm5.5 0h3.3v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.2 2.4 4.2 5.4v6.4h-3.4v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v5.8H9V9Z"/></svg>
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-5A3.9 3.9 0 0 1 6.7 8.8c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1.1a9.7 9.7 0 0 1 5.1 0c2-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1.1 2.7c0 3.9-2.3 4.7-4.5 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <p class="footer_copyright">&copy; 2026 LuxeCars. Tous droits réservés.</p>
+        </footer>
+        <script>
+            const menuToggle = document.querySelector('.menu_toggle');
+            const menu = document.querySelector('.menu');
+
+            menuToggle.addEventListener('click', () => {
+                const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+                menuToggle.setAttribute('aria-expanded', String(!isOpen));
+                menuToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+                menu.classList.toggle('is-open', !isOpen);
+            });
+
+            menu.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', () => {
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+                    menu.classList.remove('is-open');
+                });
+            });
+        </script>
+</body>
+</html>

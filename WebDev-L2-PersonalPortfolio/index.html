@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - T2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">
+            <a href="#">Espoir.</a>
+        </div>
+        <div class="menu">
+            <ul id="primary-navigation">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#project">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="primary-navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <button class="theme-toggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false" title="Activer le mode sombre">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Profil -->
+     <section id="profil">
+        <div class="left">
+            <p class="text-p1">Salut, Je Suis</p>
+            <h2 class="title-text">Espoir Seglo</h2>
+            <p class="text-p2">Développeur web</p>
+            <div class="btn-container">
+                <button class="btn-color-2" onclick="window.open('./assets/DÉVELOPPEUR WEB.pdf')">Download CV</button>
+                <button class="btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+            </div>
+            <div class="socials-container">
+                <img src="assets/linkedin.png" alt="linkedin-icon" onclick="location.href='https://LinkedIn.com/'">
+                <img src="assets/github.png" alt="github-icon" onclick="location.href='https://github.com/espoirseglo'">
+            </div>
+        </div>
+        <div class="right">
+             <img src="assets/image.jpg" alt="image profil"> 
+        </div>
+     </section>
+
+     <section id="about">
+        <p class="p1">Apprenez à mieux me connaitre</p>
+        <h1 class="title">À Propos de moi</h1>
+
+       <div class="section-container">
+            <div class="section-img-container">
+                <img src="assets/img_profile.jpg" alt="vue de profil" class="about-img">
+            </div>
+            <div class="about-details-container">
+                <div class="about-container">
+                    <div class="details-container">
+                        <img src="assets/experience.png" alt="experience icon" class="icon">
+                        <h3>Expérience</h3>
+                        <p class="p1">3+ an <br>
+                        Développement Web</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="assets/education.png" alt="education icon" class="icon">
+                        <h3>Formation</h3>
+                        <p class="p1">Institut Universitaire <br>
+                        LES COURS SONOU</p>
+                    </div>
+                </div>
+                <p class="p1">Passionné par le développement web, j'allie mes études à l'Institut Universitaire Les Cours Sonou à plus d'un an de pratique sur des projets concrets. Curieux et rigoureux, je perfectionne chaque
+                    jour mes compétences afin de créer des sites web rapides, accessibles et soignés.
+                </p>
+            </div>
+            <img src="assets/arrow.png" alt="point de défilement verticale" class="arrow" onclick="location.href='./#skills'">
+       </div>
+     </section>
+
+     <section id="skills">
+        <p class="p1">Technologies et outils </p>
+        <h1 class="title">Compétences</h1>
+        <div class="skills-container">
+            <div class="details-container skills-card skills-card-frontend">
+                <h2 class="skills_sub_title">Développement Frontend</h2>
+                <div class="article_section">
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>HTML</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>CSS</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>JavaScript</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>React</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>Tailwind CSS</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="details-container skills-card skills-card-backend">
+                <h2 class="skills_sub_title">Développement Backend </h2>
+                <div class="article_section">
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>PHP</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>Node.js</h3>
+                            <p>Basique</p>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+
+            <div class="details-container skills-card skills-card-databases">
+                <h2 class="skills_sub_title">Bases de données</h2>
+                <div class="article_section">
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>MySQL</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>PostgreSQL</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+
+            <div class="details-container skills-card skills-card-tools">
+                <h2 class="skills_sub_title">Outils de développement</h2>
+                <div class="article_section">
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>VS Code</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>Git</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>XAMPP</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="assets/checkmark.png" alt="" class="icon">
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>Intermédiaire</p>
+                        </div>
+                    </article>                    
+                </div>
+            </div>
+            <img src="assets/arrow.png" alt="point de défilement verticale" class="arrow" onclick="location.href='./#project'">            
+        </div>
+     </section>
+
+     <section id="project">
+         <p class="p1">Voir mes</p>
+         <h1 class="title">Projets</h1>
+         <div class="project_container">
+            <ul>
+                <li class="details_project_container">
+                        <img src="assets/cap.png" alt="image projet 1" class="project_img">
+                    <div class="project_text">
+                    <h2>Hackathon 2026</h2>
+                    <p class="p1">Site web de présentation du hackathon 2026 avec gestion de reservation des pass de participation selon le niveau</p>
+                    <div class="btn_container">
+                        <button onclick="location.href='https://kesug.hackathon26.com/'" class="btn-color-2">
+                            Lien du site
+                        </button>
+                        <button onclick="window.open('./assets/vid2.mp4')" class="btn-color-1">
+                            Live Demo
+                        </button>
+                    </div>
+                    </div>
+                </li>
+                <li class="details_project_container">
+                        <img src="assets/cap1.png" alt="image projet 1" class="project_img">
+                    <div class="project_text">
+                    <h2>Luxe Cars</h2>
+                    <p class="p1">Site de vente de voiture de luxe en ligne avec gestion des catalogues adapté à chaque vehicule</p>
+                    <div class="btn_container">
+                        <button onclick="location.href='https://kesug.hackathon26.com/'" class="btn-color-2">
+                            Lien du site
+                        </button>
+                        <button onclick="window.open('./assets/vid1.mp4')" class="btn-color-1">
+                            Live Demo
+                        </button>
+                    </div>
+                    </div>
+                </li>
+                <li class="details_project_container">
+                        <img src="assets/cap2.png" alt="image projet 1" class="project_img">
+                    <div class="project_text">
+                    <h2>Anonshield 2026</h2>
+                    <p class="p1">Plateforme de dénonciation et de signalement de plainte anonyme sans incription</p>
+                    <div class="btn_container">
+                        <button onclick="location.href='https://github.com/espoirseglo/ANONSHIELD.git'" class="btn-color-2">
+                            Lien du site
+                        </button>
+                        <button onclick="window.open('./assets/vid3.mp4')" class="btn-color-1">
+                            Live Demo
+                        </button>
+                    </div>
+                    </div>
+                </li>
+            </ul>
+            <img src="assets/arrow.png" alt="point de défilement verticale" class="arrow" onclick="location.href='./#contact'">           
+         </div>
+     </section>
+
+     <section id="contact">
+         <p class="p1"> N'hésitez pas à me  </p>
+         <h1 class="title">Contacter</h1>
+        
+
+         <div class="contact-content">
+             <div class="contact-details">
+                 <a class="contact-item" href="mailto:espoirseglo57@gmail.com">
+                     <span class="contact-icon" aria-hidden="true">
+                         <svg viewBox="0 0 24 24">
+                             <path d="M3 5h18v14H3z"></path>
+                             <path d="m3 6 9 7 9-7"></path>
+                         </svg>
+                     </span>
+                     <span>
+                         <strong>Email</strong>
+                         <span class="contact-value">espoirseglo57@gmail.com</span>
+                     </span>
+                 </a>
+                 <a class="contact-item" href="tel:0198183586">
+                     <span class="contact-icon" aria-hidden="true">
+                         <svg viewBox="0 0 24 24">
+                             <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"></path>
+                         </svg>
+                     </span>
+                     <span>
+                         <strong>Téléphone</strong>
+                         <span class="contact-value">0198183586</span>
+                     </span>
+                 </a>
+                 <div class="contact-item">
+                     <span class="contact-icon" aria-hidden="true">
+                         <svg viewBox="0 0 24 24">
+                             <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                             <circle cx="12" cy="10" r="2.5"></circle>
+                         </svg>
+                     </span>
+                     <span>
+                         <strong>Localisation</strong>
+                         <span class="contact-value">Parakou, Bénin</span>
+                     </span>
+                 </div>
+             </div>
+
+             <form class="contact-form" action="mailto:espoirseglo57@gmail.com" method="post" enctype="text/plain">
+                 <label for="contact-name">Votre nom</label>
+                 <input id="contact-name" name="Nom" type="text" autocomplete="name" required>
+
+                 <label for="contact-email">Votre email</label>
+                 <input id="contact-email" name="Email" type="email" autocomplete="email" required>
+
+                 <label for="contact-subject">Sujet</label>
+                 <input id="contact-subject" name="Sujet" type="text" required>
+
+                 <label for="contact-message">Votre message</label>
+                 <textarea id="contact-message" name="Message" rows="5" required></textarea>
+
+                 <button class="contact-submit" type="submit">Envoyer le message</button>
+             </form>
+         </div>
+     </section>
+     <footer class="site-footer">
+         <div class="footer-content">
+             <div class="footer-brand">
+                 <a href="#profil" class="footer-logo">Espoir.</a>
+                 <p>Développeur web</p>
+             </div>
+
+             <nav class="footer-nav" aria-label="Navigation de pied de page">
+                 <h2 class="footer-heading">Navigation</h2>
+                 <a href="#profil">Accueil</a>
+                 <a href="#about">À propos</a>
+                 <a href="#skills">Compétences</a>
+                 <a href="#project">Projets</a>
+                 <a href="#contact">Contact</a>
+             </nav>
+
+             <div class="footer-contact">
+                 <h2 class="footer-heading">Coordonnées</h2>
+                 <a href="mailto:espoirseglo57@gmail.com">espoirseglo57@gmail.com</a>
+                 <a href="tel:0198183586">0198183586</a>
+                 <span>Parakou, Bénin</span>
+             </div>
+
+             <div class="footer-social-group">
+                 <h2 class="footer-heading">Réseaux sociaux</h2>
+                 <div class="footer-socials">
+                    <a href="https://www.facebook.com/profile.php?id=61578129186259" target="_blank" rel="noopener noreferrer" aria-label="Profil Facebook d'Espoir William">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/espoir-seglo-84420637b/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn d'Espoir Seglo">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.5 9h3.4v11.5H3.5V9Zm5.5 0h3.3v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.2 2.4 4.2 5.4v6.4h-3.4v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v5.8H9V9Z"/></svg>
+                    </a>
+                    <a href="https://github.com/espoirseglo" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub espoirseglo">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-5A3.9 3.9 0 0 1 6.7 8.8c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1.1a9.7 9.7 0 0 1 5.1 0c2-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1.1 2.7c0 3.9-2.3 4.7-4.5 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+                    </a>
+                 </div>
+             </div>
+         </div>
+         <p class="footer-copyright">&copy; 2026 Espoir Seglo. Tous droits réservés.</p>
+     </footer>
+    <script>
+        const themeToggle = document.querySelector(".theme-toggle");
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navigation = document.querySelector(".nav");
+        const savedTheme = localStorage.getItem("portfolio-theme");
+
+        function setMenuOpen(isOpen) {
+            navigation.classList.toggle("menu-open", isOpen);
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
+        }
+
+        menuToggle.addEventListener("click", () => {
+            setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+        });
+
+        navigation.querySelectorAll(".menu a").forEach((link) => {
+            link.addEventListener("click", () => setMenuOpen(false));
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") setMenuOpen(false);
+        });
+
+        function setTheme(isDark) {
+            document.body.classList.toggle("dark-theme", isDark);
+            themeToggle.setAttribute("aria-pressed", String(isDark));
+            const label = isDark ? "Activer le mode clair" : "Activer le mode sombre";
+            themeToggle.setAttribute("aria-label", label);
+            themeToggle.setAttribute("title", label);
+        }
+
+        setTheme(savedTheme === "dark");
+
+        themeToggle.addEventListener("click", () => {
+            const isDark = !document.body.classList.contains("dark-theme");
+            setTheme(isDark);
+            localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversion de température</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="cadre">
+        <div class="convert">
+        <h2 class="title">Conversion de température</h2>
+        <input type="number" id="valeur" placeholder="Entrez la valeur de la température">
+        <p id="erreur" style="color: rgb(241, 62, 62);"></p>
+
+        <p class="p">De: </p>
+        <select id="entree">
+            <option selected disabled>Choisir une unité de conversion</option>
+            <option value="C">Celcius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+
+        <p class="p">Vers: </p>
+        <select id="sortie">
+            <option selected disabled>Choisir une unité de conversion</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="C">Celcius (°C)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+
+        <button id="btn">Convertir</button>
+        <h2 id="resultat">Résultat: --</h2>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
